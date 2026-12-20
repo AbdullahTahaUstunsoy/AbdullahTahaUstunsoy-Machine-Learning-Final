@@ -11,6 +11,7 @@ Bu proje, IBM/Kaggle **Telco Customer Churn** veri seti üzerinde uçtan uca bir
 
 ## 1. Veri Seti ve EDA Bulguları
 
+- **Veri seti kaynağı (Kaggle):** https://www.kaggle.com/datasets/blastchar/telco-customer-churn (IBM Sample Data Sets — BlastChar)
 - **Kaynak dosya:** `data/WA_Fn-UseC_-Telco-Customer-Churn.csv`
 - **Boyut:** `7.043` satır × `21` sütun (`customerID` çıkarıldıktan sonra `19` öznitelik: `3` sayısal, `1` ikili, `15` kategorik)
 - **Hedef sınıf dengesizliği:** `No` = `5.174` (`%73,46`) | `Yes` = `1.869` (`%26,54`) → oran **`2,77:1`**
