@@ -1,0 +1,68 @@
+{
+  "best_model_name": "Gradient Boosting (Tuned)",
+  "search_method": "RandomizedSearchCV",
+  "best_params": {
+    "subsample": 0.7,
+    "n_estimators": 300,
+    "min_samples_leaf": 5,
+    "max_depth": 2,
+    "learning_rate": 0.03
+  },
+  "cv_roc_auc_mean": 0.8507,
+  "cv_roc_auc_std": 0.0122,
+  "cv_pr_auc_mean": 0.672,
+  "cv_f1_mean": 0.5888,
+  "cv_recall_mean": 0.5251,
+  "cv_precision_mean": 0.6709,
+  "cv_accuracy_mean": 0.8055,
+  "decision_threshold": 0.5,
+  "feature_columns": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "num_cols": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "bin_cols": [
+    "SeniorCitizen"
+  ],
+  "cat_cols": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "train_rows": 5634,
+  "test_rows": 1409,
+  "sklearn_version": "1.7.2"
+}

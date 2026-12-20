@@ -1,0 +1,4 @@
+model,baseline_model,search_method,roc_auc_mean,roc_auc_std,pr_auc_mean,f1_mean,recall_mean,precision_mean,accuracy_mean,search_time_sec,best_params_json,baseline_roc_auc,roc_auc_delta
+Gradient Boosting (Tuned),Gradient Boosting,RandomizedSearchCV,0.8507,0.0122,0.672,0.5888,0.5251,0.6709,0.8055,8.02,"{""subsample"": 0.7, ""n_estimators"": 300, ""min_samples_leaf"": 5, ""max_depth"": 2, ""learning_rate"": 0.03}",0.8478,0.0029
+Random Forest (Tuned),Random Forest,RandomizedSearchCV,0.8478,0.0098,0.6616,0.6332,0.7893,0.529,0.7574,7.8,"{""n_estimators"": 300, ""min_samples_split"": 5, ""min_samples_leaf"": 4, ""max_features"": 0.3, ""max_depth"": 6, ""class_weight"": ""balanced""}",0.8215,0.0263
+Logistic Regression (Tuned),Logistic Regression,GridSearchCV,0.8463,0.0128,0.6607,0.5968,0.5485,0.6557,0.8037,2.22,"{""C"": 10.0, ""class_weight"": null, ""solver"": ""liblinear""}",0.8461,0.0002
