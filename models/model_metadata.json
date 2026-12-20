@@ -15,7 +15,7 @@
   "cv_recall_mean": 0.5251,
   "cv_precision_mean": 0.6709,
   "cv_accuracy_mean": 0.8055,
-  "decision_threshold": 0.5,
+  "decision_threshold": 0.35,
   "feature_columns": [
     "gender",
     "SeniorCitizen",
@@ -64,5 +64,20 @@
   ],
   "train_rows": 5634,
   "test_rows": 1409,
-  "sklearn_version": "1.7.2"
+  "sklearn_version": "1.7.2",
+  "default_threshold": 0.5,
+  "oof_roc_auc": 0.8501,
+  "test_roc_auc": 0.8467,
+  "test_pr_auc": 0.6649,
+  "test_f1_at_decision_threshold": 0.6392,
+  "test_recall_at_decision_threshold": 0.7246,
+  "test_precision_at_decision_threshold": 0.5717,
+  "test_accuracy_at_decision_threshold": 0.7828,
+  "top_features": [
+    "tenure",
+    "Contract",
+    "InternetService",
+    "MonthlyCharges",
+    "OnlineSecurity"
+  ]
 }
